@@ -33,7 +33,7 @@ else:
     st.success("Sucesso!")
 
     df = pd.read_csv(arquivo_csv.name,sep=",",header=0,parse_dates=True)
-
+    st.dataframe(df)
     st.html("""<div class="relatorio"> 
             <h1>Customizar:</h1>
             </div>""")
